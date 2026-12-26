@@ -1,11 +1,214 @@
-<!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
-    <meta http-equiv="Refresh" content="0; url='https://example.com/'" />
-    <script>window.location.replace("https://example.com/");</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BYPASSXRCH — Bypass Safelink & React Channel WA</title>
+  <meta name="description" content="BYPASSXRCH: bypass safelink dan React Channel WhatsApp dengan tampilan neo brutalism yang ngegas.">
+  <meta name="theme-color" content="#ffe500">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23ffe500' stroke='%230b0b0b' stroke-width='8'/%3E%3Ctext x='50' y='72' font-family='Arial Black,Arial' font-size='62' font-weight='900' text-anchor='middle' fill='%230b0b0b'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
 </head>
-<body style="margin:0;padding:0;background-color:#ffffff;display:flex;justify-content:center;align-items:center;height:100vh;font-family:sans-serif;">
-    Redirecting...
+<body>
+  <!-- Decorative background blocks -->
+  <div class="bg-decor" aria-hidden="true">
+    <span class="decor decor-1"></span>
+    <span class="decor decor-2"></span>
+    <span class="decor decor-3"></span>
+    <span class="decor decor-4"></span>
+    <span class="decor decor-5"></span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="BYPASSXRCH beranda">
+      <span class="brand-chunk brand-a">BYPASS</span><span class="brand-chunk brand-b">XRCH</span>
+    </a>
+    <nav class="site-nav" aria-label="Navigasi utama">
+      <a href="#tools">Tools</a>
+      <a href="#cara">Cara Pakai</a>
+      <a href="#platforms">Platform</a>
+    </nav>
+    <span class="status-pill" title="Server online"><span class="status-dot" aria-hidden="true"></span> ONLINE</span>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>BYPASS SAFELINK</span><span class="star">★</span>
+        <span>REACT CHANNEL WA</span><span class="star">★</span>
+        <span>GRATIS</span><span class="star">★</span>
+        <span>TANPA RIBET</span><span class="star">★</span>
+        <span>CEPAT</span><span class="star">★</span>
+      </div>
+      <div class="marquee-group">
+        <span>BYPASS SAFELINK</span><span class="star">★</span>
+        <span>REACT CHANNEL WA</span><span class="star">★</span>
+        <span>GRATIS</span><span class="star">★</span>
+        <span>TANPA RIBET</span><span class="star">★</span>
+        <span>CEPAT</span><span class="star">★</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero reveal">
+      <div class="hero-badges">
+        <span class="badge badge-cyan">2 TOOLS</span>
+        <span class="badge badge-pink">GRATIS</span>
+        <span class="badge badge-green">NO RIBET</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="word word-a">BYPASS</span><span class="word word-b">XRCH</span>
+      </h1>
+      <p class="hero-typed">
+        Tool buat buka <span class="typed-wrap"><span id="typed" class="typed"></span><span class="caret" aria-hidden="true"></span></span>
+      </p>
+      <p class="hero-sub">
+        Lewatin safelink yang bikin pusing dan jalanin React Channel WhatsApp cuma dengan tempel link.
+        Nggak pakai daftar, nggak pakai drama.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-yellow" href="#tools"><span class="btn-label">Mulai Bypass</span><span aria-hidden="true">↓</span></a>
+        <a class="btn btn-white" href="#cara"><span class="btn-label">Lihat Cara Pakai</span></a>
+      </div>
+    </section>
+
+    <!-- TOOLS -->
+    <section id="tools" class="section reveal">
+      <div class="section-head">
+        <span class="kicker">TOOLS</span>
+        <h2>Pilih tool, tempel link, gas!</h2>
+      </div>
+
+      <div class="tool-shell lift-card">
+        <div class="tabs" role="tablist" aria-label="Pilih tool">
+          <button class="tab is-active" id="tab-rchv2" role="tab" type="button" aria-controls="panel-rchv2" aria-selected="true" data-tool="rchv2">
+            <span class="tab-ico" aria-hidden="true">⚡</span>
+            <span class="tab-name">React Channel WA</span>
+            <span class="tab-tag">RCH</span>
+          </button>
+          <button class="tab" id="tab-skiplink" role="tab" type="button" aria-controls="panel-skiplink" aria-selected="false" data-tool="skiplink">
+            <span class="tab-ico" aria-hidden="true">🔓</span>
+            <span class="tab-name">Bypass Safelink</span>
+            <span class="tab-tag">SFL</span>
+          </button>
+        </div>
+
+        <div class="tab-body">
+          <!-- Panel: React Channel WA -->
+          <div class="panel is-active" id="panel-rchv2" role="tabpanel" aria-labelledby="tab-rchv2">
+            <p class="panel-desc">
+              Tempel link channel <strong>WhatsApp</strong> kamu, pilih emoji reaksinya sendiri, nanti server kami yang proses lewat
+              <strong>React Channel WA</strong>. Hasilnya muncul rapi dalam bentuk kartu, lengkap dengan tombol copy kalau ada link.
+            </p>
+            <form class="tool-form" id="form-rchv2" novalidate>
+              <label class="field-label" for="input-rchv2">Link channel WhatsApp</label>
+              <div class="field-row">
+                <input class="input" id="input-rchv2" name="link" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://whatsapp.com/channel/0029Vb..." aria-describedby="hint-rchv2">
+                <button class="btn btn-yellow btn-submit" type="submit">
+                  <span class="btn-label">Gaskeun!</span><span class="btn-arrow" aria-hidden="true">→</span>
+                </button>
+              </div>
+              <label class="field-label emoji-label" for="emoji-input-rchv2">Emoji reaksi (isi sendiri)</label>
+              <div class="emoji-row">
+                <input class="input emoji-input" id="emoji-input-rchv2" name="emoji" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="16" placeholder="Ketik atau tempel emoji, contoh: 🔥" aria-describedby="hint-rchv2">
+                <div class="emoji-quick" role="group" aria-label="Pilih cepat emoji">
+                  <button type="button" class="emoji-opt" data-emoji="👍" aria-label="Pakai emoji jempol">👍</button>
+                  <button type="button" class="emoji-opt" data-emoji="❤️" aria-label="Pakai emoji hati">❤️</button>
+                  <button type="button" class="emoji-opt" data-emoji="🔥" aria-label="Pakai emoji api">🔥</button>
+                  <button type="button" class="emoji-opt" data-emoji="😂" aria-label="Pakai emoji ketawa">😂</button>
+                  <button type="button" class="emoji-opt" data-emoji="😮" aria-label="Pakai emoji kaget">😮</button>
+                  <button type="button" class="emoji-opt" data-emoji="😢" aria-label="Pakai emoji sedih">😢</button>
+                  <button type="button" class="emoji-opt" data-emoji="🙏" aria-label="Pakai emoji doa">🙏</button>
+                </div>
+              </div>
+              <p class="field-hint" id="hint-rchv2">Contoh: <code>https://whatsapp.com/channel/0029Vb...</code> · isi emoji reaksi sendiri di atas, atau klik tombol cepatnya</p>
+            </form>
+            <div class="feedback" id="feedback-rchv2" aria-live="polite"></div>
+          </div>
+
+          <!-- Panel: Bypass Safelink -->
+          <div class="panel" id="panel-skiplink" role="tabpanel" aria-labelledby="tab-skiplink" hidden>
+            <p class="panel-desc">
+              Tempel URL safelink kamu (SFL, Movelink, SafelinkU, Ouo, ShrinkMe, Linkvertise, Adf.ly, dan lain-lain).
+              Kami ambil link tujuan akhirnya, terus tinggal kamu copy atau buka langsung.
+            </p>
+            <form class="tool-form" id="form-skiplink" novalidate>
+              <label class="field-label" for="input-skiplink">URL safelink</label>
+              <div class="field-row">
+                <input class="input" id="input-skiplink" name="url" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://ouo.io/xxxxx" aria-describedby="hint-skiplink">
+                <button class="btn btn-cyan btn-submit" type="submit">
+                  <span class="btn-label">Gaskeun!</span><span class="btn-arrow" aria-hidden="true">→</span>
+                </button>
+              </div>
+              <p class="field-hint" id="hint-skiplink">Contoh: <code>https://shrinkme.io/xxxxx</code> atau <code>https://sfl.gl/xxxxx</code></p>
+            </form>
+            <div class="feedback" id="feedback-skiplink" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLATFORMS -->
+    <section id="platforms" class="section reveal">
+      <div class="section-head">
+        <span class="kicker kicker-pink">PLATFORM</span>
+        <h2>Safelink yang biasa dibypass</h2>
+      </div>
+      <div class="chips lift-card">
+        <span class="chip chip-yellow">SFL</span>
+        <span class="chip chip-cyan">Movelink</span>
+        <span class="chip chip-pink">SafelinkU</span>
+        <span class="chip chip-green">Ouo</span>
+        <span class="chip chip-yellow">ShrinkMe</span>
+        <span class="chip chip-cyan">Linkvertise</span>
+        <span class="chip chip-pink">Adf.ly</span>
+        <span class="chip chip-white">dan lain-lain</span>
+      </div>
+    </section>
+
+    <!-- HOW TO -->
+    <section id="cara" class="section reveal">
+      <div class="section-head">
+        <span class="kicker kicker-cyan">CARA PAKAI</span>
+        <h2>Cuma tiga langkah, beres!</h2>
+      </div>
+      <div class="steps">
+        <article class="step step-yellow lift-card reveal" style="--reveal-delay: 0ms">
+          <span class="step-num">01</span>
+          <h3>Tempel link</h3>
+          <p>Salin link safelink atau link channel WhatsApp kamu, terus tempel ke kolom yang tersedia di tool.</p>
+        </article>
+        <article class="step step-cyan lift-card reveal" style="--reveal-delay: 110ms">
+          <span class="step-num">02</span>
+          <h3>Tekan Gaskeun</h3>
+          <p>Klik tombolnya dan tunggu animasi loading jalan. Server kami yang ngurus request ke API.</p>
+        </article>
+        <article class="step step-pink lift-card reveal" style="--reveal-delay: 220ms">
+          <span class="step-num">03</span>
+          <h3>Salin hasilnya</h3>
+          <p>Link tujuan muncul di kartu hasil. Tinggal klik <strong>Copy link</strong> atau <strong>Buka link</strong>. Selesai!</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-chunk brand-a">BYPASS</span><span class="brand-chunk brand-b">XRCH</span>
+      </div>
+      <p class="credit">developed by jiyyad tools</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;edd0c47c6a254954a191049eb4eb9b16&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
 </body>
+
 </html>
